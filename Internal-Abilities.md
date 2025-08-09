@@ -1,0 +1,2 @@
+- todo: units have internal abilities like Amov for moving commands etc.
+- Building during construction has ability 'ABnP' and during upgrade 'AUnP' - [ref](https://github.com/lep/jassdoc/pull/187)
