@@ -1,0 +1,1 @@
+The background music played in game is not synced between players in a game. The played lobby music resets once the map is loaded and thematic music is probably one of the race's themes, whomever the player currently plays at.
